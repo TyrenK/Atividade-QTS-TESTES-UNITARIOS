@@ -7,7 +7,8 @@ R: O problema com a função remover item acontece quando você remove algum pro
 verificar o comportamento correto da função calcularTotal. (sem código, apenas
 descrição)
 
-R: Há outros dois jeitos interessantes de verificar o comportamento da função calcularTotal. Um teste seria de múltiplas carrinhos diferentes para ele calcular o total de cada um e o outro teste teria todos os produtos múltiplas vezes.
+R: Há outros dois jeitos interessantes de verificar o comportamento da função calcularTotal. Um teste seria de múltiplas carrinhos diferentes para ele calcular o total de cada um e o outro teste teria todos os produtos em um carrinho só múltiplas vezes.
+
 
 3- O que acontece se aplicar um desconto de valor negativo na função aplicarDesconto?
 Há alguma medida interessante a se tomar a partir da sua conclusão?
