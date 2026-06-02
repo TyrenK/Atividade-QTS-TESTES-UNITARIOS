@@ -1,0 +1,16 @@
+1- Há um problema na tela do Bentão Lanches com a função remover item. Descreva o
+problema encontrado.
+
+R: O problema com a função remover item acontece quando você remove algum produto que foi escolhido mais de uma vez. Ao invés de apagar somente um dos itens, ela apaga todos os itens do mesmo produto.
+
+2- Descreva outros dois testes que seriam interessantes de serem realizados para
+verificar o comportamento correto da função calcularTotal. (sem código, apenas
+descrição)
+
+R: Há outros dois jeitos interessantes de verificar o comportamento da função calcularTotal. Um teste seria de múltiplas carrinhos diferentes para ele calcular o total de cada um e o outro teste teria todos os produtos múltiplas vezes.
+
+3- O que acontece se aplicar um desconto de valor negativo na função aplicarDesconto?
+Há alguma medida interessante a se tomar a partir da sua conclusão?
+
+R: No caso, não escolhemos exatamente o desconto na função, mas o percentual. Caso aplicássemos um valor percentual negativo, o valor total não diminuiria, mas aumentaria. Eu não diria interessante, mas seria engraçado mudar o nome da função para aplicarJuros e colocar juros no carrinho.
+
